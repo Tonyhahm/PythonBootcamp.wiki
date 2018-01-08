@@ -22,6 +22,13 @@ Constructing Tuples
 * mix object types  
 `t = ('one',2)`  
 
+Basic Tuple Methods
+* Use .index to enter a value and return the index  
+`t.index('one')`  
+0  
+* Use .count to count the number of times a value appears  
+`t.count('one')`  
+1
 
 
 
