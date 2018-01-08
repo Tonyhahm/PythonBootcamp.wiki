@@ -3,9 +3,17 @@ Welcome to the PythonBootcamp wiki!
 
 ## Dictionaries
 Constructing a Dictionary
-* Make a dictionary with {} and : to signify a key and a value <br/>  
-`my_dict = {'key1':'value1','key2':'value2'}` <br/>  
-Constructing a Dictionary
+* Make a dictionary with {} and : to signify a key and a value  
+`my_dict = {'key1':'value1','key2':'value2'}`  
+`my_dict = {'key1':123,'key2':[12,23,33],'key3':['item0','item1','item2']}`
+
+* Subtract 123 from the value  
+`my_dict['key1'] = my_dict['key1'] - 123`
+* Set the object equal to itself minus 123  
+`my_dict['key1'] -= 123`    
+output = -123
+
+
 
 
 
