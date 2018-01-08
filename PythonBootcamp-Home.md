@@ -15,8 +15,12 @@ output = -123
    
   
 ## Tuples
-Constructing Tuples
-* 
+You would use tuples to present things that shouldn't be changed, such as days of the week, or dates on a calendar.  
+
+
+Constructing Tuples  
+* mix object types  
+`t = ('one',2)`  
 
 
 
