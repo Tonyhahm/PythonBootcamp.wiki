@@ -12,6 +12,11 @@ Constructing a Dictionary
 * Set the object equal to itself minus 123  
 `my_dict['key1'] -= 123`    
 output = -123
+   
+  
+## Tuples
+Constructing Tuples
+* 
 
 
 
