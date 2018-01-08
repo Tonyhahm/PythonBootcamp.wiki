@@ -45,6 +45,5 @@ Python Opening a file
 * Open the text.txt we made earlier  
 `my_file = open('test.txt')`  
   
-* * 1. 
-1. > fsfdsfdsfdsf
+
 
