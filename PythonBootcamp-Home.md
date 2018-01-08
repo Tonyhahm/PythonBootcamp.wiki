@@ -1,9 +1,8 @@
 Welcome to the PythonBootcamp wiki!
 
-#Dictionaries
 
+# Dictionaries
 ***
-
 Constructing a Dictionary
 # Make a dictionary with {} and : to signify a key and a value
 <pre><code>my_dict = {'key1':'value1','key2':'value2'}</code></pre>
