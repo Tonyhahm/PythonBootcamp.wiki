@@ -36,6 +36,7 @@ Python has a built-in open function that allows us to open and play with basic f
 
 
 iPython Writing a file  
+* overwrite test.txt  
 `%%writefile test.txt`   
 `Hello, this is a quick test file`
     
@@ -44,5 +45,6 @@ Python Opening a file
 * Open the text.txt we made earlier  
 `my_file = open('test.txt')`  
   
-
+* * 1. 
+1. > fsfdsfdsfdsf
 
