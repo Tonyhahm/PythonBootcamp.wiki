@@ -47,3 +47,8 @@ Python Opening a file
   
 
 
+## Set and Booleans
+
+
+
+
