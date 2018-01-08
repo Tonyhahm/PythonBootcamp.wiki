@@ -31,5 +31,18 @@ Basic Tuple Methods
 1
 
 
+## Files  
+Python has a built-in open function that allows us to open and play with basic file types. 
+
+
+iPython Writing a file  
+`%%writefile test.txt`   
+`Hello, this is a quick test file`
+    
+  
+Python Opening a file
+* Open the text.txt we made earlier  
+`my_file = open('test.txt')`  
+  
 
 
