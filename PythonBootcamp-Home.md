@@ -48,7 +48,21 @@ Python Opening a file
 
 
 ## Set and Booleans
+Set: Sets are unordered collection of unique elements.
+* set() function  
+`x=set()`  
+* we add to sets with the add() method   
+`x.add()`
+* Create a list with repeats  
+`l = [1,1,1,2,2,2,2,3,3,3,4]`  
+* Cast as set to get unique values  
+`set(l)`   {1, 2, 3, 4}
 
+Booleans: Python comes with Booleans (with predefined True and False displays that are basically just the integers 1 and 0).
+* Set object to be a boolean  
+`a = True`
 
+* None placeholder  
+`b = None`  
 
 
