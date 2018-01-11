@@ -53,3 +53,10 @@ square2 = lambda num: num**2
 
 square2(10)
 ```
+
+* Check if a number is even
+```
+even = lambda num: num%2 == 0
+
+even(4)     True
+```
