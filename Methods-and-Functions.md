@@ -60,3 +60,10 @@ even = lambda num: num%2 == 0
 
 even(4)     True
 ```
+
+* Grab the first character of a string
+```
+first = lambda s: s[0]
+
+first('hello')     'h'
+```
