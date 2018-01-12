@@ -42,3 +42,8 @@ def greet():
 
 greet()
 ```
+
+
+## checking what are current local and global bariables.
+   * globals() 
+   * locals() 
