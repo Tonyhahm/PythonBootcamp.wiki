@@ -67,3 +67,13 @@ first = lambda s: s[0]
 
 first('hello')     'h'
 ```
+
+* example - Unique list
+```
+def unique_list(l):
+    x = []
+    for a in l:
+        if a not in x:
+            x.append(a)
+    return x
+```
