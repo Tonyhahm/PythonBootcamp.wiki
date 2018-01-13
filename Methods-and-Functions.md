@@ -77,3 +77,10 @@ def unique_list(l):
             x.append(a)
     return x
 ```
+
+* example - Finding Title words
+```
+k = "The quick brown fox jumps over the lazy dog"
+for c in k.split():
+    print c, c.istitle()
+```
