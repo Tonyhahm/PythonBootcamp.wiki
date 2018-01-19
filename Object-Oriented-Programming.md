@@ -28,16 +28,37 @@ For example we can create a class called Dog.   An attribute of a dog may be its
 
 
 ## Atributes
-the syntax for creating an attribute is: self.attribute = something  
+* the syntax for creating an attribute is: self.attribute = something  
 There is a special method called: __init__()  
 This method is used to initialize the attributes of an object.
 
 ```
 Class Dog (object):  
-   def __init__(self.breed):
+   def __init__(self,breed):
       self.breed = breed
 
 sam = Dog(breed= 'Lab')
 frank = Dog(breed='Huskie')
+
+sam.breed       'Lab'
+frank.breed     'Huskie'
 ```
+
+* Class object attributes
+```
+class Dog(object):
+   # Class Object Attribute
+   species = 'mammal'
+   def __init__(self,breed,name):
+      self.breed = breed
+      self.name = name
+
+sam = Dog('Lab','Sam')
+
+sam.name         'Sam'
+sam.breed        'Lab'
+sam.species      'mammal'
+```
+
+
 
