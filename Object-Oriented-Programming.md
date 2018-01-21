@@ -99,7 +99,7 @@ print 'Area is: ',c.area()
 * It's the instance.  
 how you withdraw money from a Customer object (which we'll call self) and a dollar figure (which we'll call amount).  
 self is the instance of the Customer that withdraw is being called on.  
-`jeff.withdraw(100.0)` is just shorthand for `Customer.withdraw(jeff, 100.0)
+`jeff.withdraw(100.0)` is just shorthand for `Customer.withdraw(jeff, 100.0)`
 
 
 ```
