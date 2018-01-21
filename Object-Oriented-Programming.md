@@ -2,6 +2,7 @@
 * everything is an object in Python
 
 ## Class
+* Simply a logical grouping of data and functions   
 * The user defined objects are created using the class keyword. The class is a blueprint that defines a nature of a future object. From classes we can construct instances.
 * An instance is a specific object created form a particular class.
 
