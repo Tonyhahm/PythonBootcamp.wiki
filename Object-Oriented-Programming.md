@@ -132,3 +132,5 @@ class Customer(object):
         self.balance += amount
         return self.balance
 ```
+
+`jeff = Customer ('Jeff Knupp', 1000.0)`
