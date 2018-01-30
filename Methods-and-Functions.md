@@ -88,10 +88,10 @@ for c in k.split():
 * example - reduce 
 
 ```
-digits_to_num([3,4,3,2,1]) >>> 34321
-
 def digits_to_num(digits):
     return reduce(lambda x,y: x*10+y,digits)
+
+digits_to_num([3,4,3,2,1]) >>> 34321
 ```
 
 ```
