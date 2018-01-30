@@ -20,8 +20,6 @@ elif case2:
 else:   
     perform action 3  
 
-
-
 ```
 money = 1
 if money:
@@ -30,8 +28,6 @@ else:
    print 'stop'
 ```
 gogogo
-
-
 
 ```
 money = 0
