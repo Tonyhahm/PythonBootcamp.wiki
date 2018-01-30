@@ -31,6 +31,7 @@ def all(iterable):
    return True
 
 all(lst)    True
+
 ```
 
 
