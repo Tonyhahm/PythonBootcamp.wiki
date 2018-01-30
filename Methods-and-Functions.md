@@ -84,3 +84,27 @@ k = "The quick brown fox jumps over the lazy dog"
 for c in k.split():
     print c, c.istitle()
 ```
+
+* example - reduce 
+
+```
+digits_to_num([3,4,3,2,1]) >>> 34321
+
+def digits_to_num(digits):
+    return reduce(lambda x,y: x*10+y,digits)
+```
+
+```
+l = [3,4,3,2,1]
+
+def digits_to_num(digits):
+    a = 1
+    s = 0
+    for item in digits:
+        s = item*10**(len(l)-a) + s
+        a = a + 1
+    return s
+
+digits_to_num(l)   >>> 34321
+```
+
