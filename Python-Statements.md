@@ -19,3 +19,46 @@ elif case2:
     perform action2  
 else:   
     perform action 3  
+
+
+
+```
+money = 1
+if money:
+   print 'gogogo'
+else:
+   print 'stop'
+```
+gogogo
+
+```
+money = 0
+if money:
+   print 'gogogo'
+else:
+   print 'stop'
+```
+stop
+
+
+```
+money = ''
+if money:
+   print 'gogogo'
+else:
+   print 'stop'
+```
+stop
+
+```
+money = ' '
+if money:
+   print 'gogogo'
+else:
+   print 'stop'
+```
+gogogo
+
+
+
+
