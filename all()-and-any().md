@@ -31,10 +31,8 @@ def all(iterable):
    return True
 
 all(lst)    True
+```
 
-
-
-``
 
 * any() will return if any of the elements in the iterable are Ture. It is equivalent to the following function code:
 ```
