@@ -25,37 +25,34 @@ money = 1
 if money:
    print 'gogogo'
 else:
-   print 'stop'
+   print 'stop' >>>  gogogo
 ```
-gogogo
+
 
 ```
 money = 0
 if money:
    print 'gogogo'
 else:
-   print 'stop'
+   print 'stop' >>> stop
 ```
-stop
-
 
 ```
 money = ''
 if money:
    print 'gogogo'
 else:
-   print 'stop'
+   print 'stop' >>> stop
 ```
-stop
 
 ```
 money = ' '
 if money:
    print 'gogogo'
 else:
-   print 'stop'
+   print 'stop'  >>>  gogogo
 ```
-gogogo
+
 
 
 
