@@ -11,6 +11,31 @@ def all(iterable):
    return True
 ```
 
+*reference
+```
+lst = [True,True,False,True]
+
+def all(iterable):
+   for element in iterable:
+      if not element:
+         return False
+   return True
+
+all(lst)    False
+
+
+def all(iterable):
+   for element in iterable:
+      if not element in iterable:
+         return False
+   return True
+
+all(lst)    True
+
+
+
+``
+
 * any() will return if any of the elements in the iterable are Ture. It is equivalent to the following function code:
 ```
 def any(iterable):
