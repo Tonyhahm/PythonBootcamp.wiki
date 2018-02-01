@@ -39,11 +39,17 @@ def func_needs_decorator():
     print "This function is in need of a Decorator"
 ```
 <br><br/>
-```func_needs_decorator()```   
+```
+func_needs_decorator()
+```   
 _This function is in need of a Decorator_  
 <br><br/>
-```func_needs_decorator = new_decorator(func_needs_decorator)```  
-```func_needs_decorator()```  
+```
+func_needs_decorator = new_decorator(func_needs_decorator)
+```  
+```
+func_needs_decorator()
+```  
 _Code would be here, before executing the func_  
 _This function is in need of a Decorator_  
 _Code here will execute after the func()_  
@@ -53,7 +59,9 @@ _Code here will execute after the func()_
 def func_needs_decorator():
     print "This function is in need of a Decorator"
 ```
-```func_needs_decorator()```  
+```
+func_needs_decorator()
+```  
 _Code would be here, before executing the func_  
 _This function is in need of a Decorator_  
 _Code here will execute after the func()_  
