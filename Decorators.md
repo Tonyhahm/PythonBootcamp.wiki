@@ -2,7 +2,7 @@
 Decorators can be thought of as functions which modify the functionality of other function. They help your code shorter and more "Pythonic"
 
 
-* Functions as Arguments
+* Functions as Arguments  
 how to pass functions as arguments into other functions
 
 ```
