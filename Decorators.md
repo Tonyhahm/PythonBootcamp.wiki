@@ -19,7 +19,7 @@ other(hello)
 ```
 Other code would go here  
 Hi John!
-<t> <\t>
+<\br>
 * Creating a Decorator
 
 ```
