@@ -17,6 +17,6 @@ def other(func):
 ```
 other(hello)
 ```
-Other code would go here
+Other code would go here  
 Hi John!
 
